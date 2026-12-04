@@ -1,5 +1,235 @@
 [
   {
+    "timestamp": "2026-12-04T11:34:32+00:00",
+    "source": "Defense News",
+    "title": "The PLA super-sizes its weapons displays it at China’s biennial air show",
+    "url": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "China’s armed forces will display an unusually large, advanced arsenal at an international air show next week in an effort to show strength before a domestic audience and foreign governments, and with an eye on exports.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T10:34:46+00:00",
+    "source": "Defense News",
+    "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+    "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "The alliance’s Eastern Flank Deterrence Initiative is moving toward an initial operational capability for counter-drone operations in 2027.",
+    "tags": [
+      "battlefield",
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T08:30:27+00:00",
+    "source": "War on the Rocks",
+    "title": "The Missing Evidence Behind Hegseth’s War College Reforms",
+    "url": "https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "<p>A lifetime of military experience is no guarantee of strategic wisdom, in part because winning battles does not necessarily translate into winning wars. This is why the senior service colleges exist: to prepare senior officers to think and act strategically to win wars.&#160;Over the past decades, successive reviews of professional military education have returned to the same essential purpose: developing senior uniformed officers and leaders who think clearly and decide well when it counts. The 2026 review of senior service colleges offered the opportunity for a rigorous, evidence-based look at how well the professional military education enterprise meets those goals.&#160;&#160;That</p>\n<p>The post <a href=\"https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/\">The Missing Evidence Behind Hegseth’s War College Reforms</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T21:33:05+00:00",
+    "source": "Long War Journal",
+    "title": "Ukraine moves to create unified command for long-range strikes",
+    "url": "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php",
+    "category": "proxy",
+    "region": "Middle East",
+    "summary": "<p>Ukraine plans to consolidate its deep-strike operations under a single command, aiming to improve coordination and efficiency as the war becomes increasingly defined by strategic bombardment.</p>\n<p>The post <a href=\"https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php\">Ukraine moves to create unified command for long-range strikes</a> appeared first on <a href=\"https://www.longwarjournal.org\">FDD&#039;s Long War Journal</a>.</p>",
+    "tags": [
+      "proxy"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T21:21:25+00:00",
+    "source": "Breaking Defense",
+    "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
+    "url": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/",
+    "category": "escalation",
+    "region": "United States",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10109091-scaled-e1796329434855-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>&#8220;Industry, my ask to you, is team with each other, come up with the collaborative solutions so that we can actually design, build, operate together and deploy it as fast as humanly possible to make sure it actually meets our training objectives,” Alex Miller said. </p>",
+    "tags": [
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T21:05:45+00:00",
+    "source": "Defense News",
+    "title": "US general discusses peacekeeping force in southern Gaza",
+    "url": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T20:40:48+00:00",
+    "source": "Defense News",
+    "title": "US Army looks to transform commercial bulldozers for combat",
+    "url": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T20:28:11+00:00",
+    "source": "Defense News",
+    "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+    "url": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
+    "tags": [
+      "battlefield",
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T19:21:43+00:00",
+    "source": "Breaking Defense",
+    "title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for  more ranges",
+    "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/",
+    "category": "escalation",
+    "region": "United States",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2025/08/gmars-08-03-release-hr-e1754399507509-1024x576.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>An official from ATEC said 150 companies have indicated they&#8217;d like to participate in the program, and thus far, the Army has completed around two dozen test actions and is gearing up to hold 93 more. </p>",
+    "tags": [
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T17:55:39+00:00",
+    "source": "Breaking Defense",
+    "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
+    "url": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/",
+    "category": "escalation",
+    "region": "United States",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU44-pb-1-1024x576.png\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>Two key senators are pushing back on plans to abandon electromagnetic aircraft launch systems.</p>",
+    "tags": [
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T17:51:13+00:00",
+    "source": "Defense News",
+    "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+    "url": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T17:47:54+00:00",
+    "source": "Long War Journal",
+    "title": "Iran’s war within: Regime survival and the Iranian resistance",
+    "url": "https://www.longwarjournal.org/archives/2026/12/irans-war-within-regime-survival-and-the-iranian-resistance.php",
+    "category": "proxy",
+    "region": "Middle East",
+    "summary": "<p>The Islamic Republic is tightening its grip on power despite mounting economic pressure and significant military losses. Bill Roggio is joined by FDD Research Analyst and Long War Journal contributor Janatan Sayeh to examine Supreme Leader Mojtaba Khamenei's restructuring of Iran's intelligence apparatus, his growing reliance on the IRGC, and the regime's efforts to counter Israeli intelligence penetration and suppress dissent.</p>\n<p>The post <a href=\"https://www.longwarjournal.org/archives/2026/12/irans-war-within-regime-survival-and-the-iranian-resistance.php\">Iran&#8217;s war within: Regime survival and the Iranian resistance</a> appeared first on <a href=\"https://www.longwarjournal.org\">FDD&#039;s Long War Journal</a>.</p>",
+    "tags": [
+      "proxy"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T17:26:22+00:00",
+    "source": "Defense News",
+    "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+    "url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T17:16:00+00:00",
+    "source": "Defense News",
+    "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
+    "url": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "Recent submarine exercises suggest China and Russia could work together in a crisis or conflict in the Pacific.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T16:36:58+00:00",
+    "source": "Defense News",
+    "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
+    "url": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts say.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T16:10:12+00:00",
+    "source": "Defense News",
+    "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
+    "url": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "“And we’re not the Russians who, quite frankly, are losing 30,000 soldiers every single month” in Ukraine, said U.S. Army Brig. Gen. Steven Carpenter.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T15:55:01+00:00",
+    "source": "Breaking Defense",
+    "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
+    "url": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
+    "category": "escalation",
+    "region": "United States",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"575\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/IMG_20261203_085745377_HDR-scaled-e1796293797505-1024x575.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>&#8220;We&#8217;re using some very advanced tools now to speed our targeting,&#8221; said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command. </p>",
+    "tags": [
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T15:11:23+00:00",
+    "source": "War on the Rocks",
+    "title": "Money, Machines, and Malice: The AI Race Against Ourselves",
+    "url": "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "<p>Michael Sulmeyer (Georgetown), Jennifer Hudleston (Cato), and Ben Buchanan (Johns Hopkins) spoke with Ryan about the implications of the AI race in terms of China, the NVIDIA/Jensen Huang Scandal, regulation, and more. An essential discussion for anyone interested in the future of &#8230; the world. This episode is brought to you by Air, the leader in enterprise readiness. Learn more about Air at https://warontherocks.com/air Image: Geekerwan via Wikimedia Commons</p>\n<p>The post <a href=\"https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/\">Money, Machines, and Malice: The AI Race Against Ourselves</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T14:00:00+00:00",
+    "source": "Breaking Defense",
+    "title": "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+    "url": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/",
+    "category": "escalation",
+    "region": "United States",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/DSC05138-2-scaled-e1796306026638-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>Under a &#8220;multimillion dollar contract,&#8221; Ursa will design and develop a mid-size solid rocket motor from scratch, the company&#8217;s president told Breaking Defense.</p>",
+    "tags": [
+      "escalation"
+    ]
+  },
+  {
     "timestamp": "2026-12-03T13:00:00+00:00",
     "source": "Breaking Defense",
     "title": "Trump heads to Reagan: What to expect from the president, and the conference",
