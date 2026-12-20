@@ -1,42 +1,42 @@
 [
   {
-    "timestamp": "2026-12-20T02:29:42.924452+00:00",
+    "timestamp": "2026-12-20T16:22:43.742384+00:00",
     "symbol": "BZ=F",
     "name": "Brent Crude",
-    "price": 90.0199966430664
+    "price": 87.80000305175781
   },
   {
-    "timestamp": "2026-12-20T02:29:42.924452+00:00",
+    "timestamp": "2026-12-20T16:22:43.742384+00:00",
     "symbol": "CL=F",
     "name": "WTI Crude",
-    "price": 81.25
+    "price": 80.69000244140625
   },
   {
-    "timestamp": "2026-12-20T02:29:42.924452+00:00",
+    "timestamp": "2026-12-20T16:22:43.742384+00:00",
     "symbol": "NG=F",
     "name": "Natural Gas",
     "price": 3.571000099182129
   },
   {
-    "timestamp": "2026-12-20T02:29:42.924452+00:00",
+    "timestamp": "2026-12-20T16:22:43.742384+00:00",
     "symbol": "ITA",
     "name": "Defense ETF",
     "price": 73.25
   },
   {
-    "timestamp": "2026-12-20T02:29:42.924452+00:00",
+    "timestamp": "2026-12-20T16:22:43.742384+00:00",
     "symbol": "SEA",
     "name": "Shipping ETF",
     "price": 20.239999771118164
   },
   {
-    "timestamp": "2026-12-20T02:29:42.924452+00:00",
+    "timestamp": "2026-12-20T16:22:43.742384+00:00",
     "symbol": "GSG",
     "name": "Commodity Index",
     "price": 32.029998779296875
   },
   {
-    "timestamp": "2026-12-20T02:29:42.924452+00:00",
+    "timestamp": "2026-12-20T16:22:43.742384+00:00",
     "symbol": "^VIX",
     "name": "Volatility Index",
     "price": 17.389999389648438
