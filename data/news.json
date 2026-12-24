@@ -1,5 +1,54 @@
 [
   {
+    "timestamp": "2026-12-23T22:54:56+00:00",
+    "source": "Defense News",
+    "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+    "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "The announcement comes the day before the first of three holiday ceasefires.",
+    "tags": [
+      "battlefield",
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T20:42:43+00:00",
+    "source": "Breaking Defense",
+    "title": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
+    "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+    "category": "escalation",
+    "region": "United States",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"575\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/ukraine_starlink-scaled-e1675884833187-1024x575.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October. </p>",
+    "tags": [
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T20:00:00+00:00",
+    "source": "Breaking Defense",
+    "title": "A major weapons buildup and a blue wave: 2026 in review",
+    "url": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/",
+    "category": "escalation",
+    "region": "United States",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/9541366-scaled-e1796067482309-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress.</p>",
+    "tags": [
+      "escalation"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T19:12:10+00:00",
+    "source": "Defense News",
+    "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+    "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+    "category": "battlefield",
+    "region": "Global",
+    "summary": "Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.",
+    "tags": [
+      "battlefield"
+    ]
+  },
+  {
     "timestamp": "2026-12-23T17:43:52+00:00",
     "source": "Defense News",
     "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
